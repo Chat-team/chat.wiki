@@ -26,6 +26,5 @@
             or "failed"      // empty userid or empty password
                              // or empty nickname or wrong password
             or "error",      // no such userid
-    username: 23,
 }
 ```
