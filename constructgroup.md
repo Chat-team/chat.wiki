@@ -7,8 +7,8 @@
 
 ```
 {
-    groupname: "g1",
-    description: "lala",
+    "groupname" : "g1",
+    "description" : "lala",
 }
 ```
 
@@ -19,7 +19,7 @@
 
 ```
 {
-    status: "success"       // construct success.    
+    "status" : "success"       // construct success.    
             or "failed",     // groupname or admin is null.
 }
 ```
