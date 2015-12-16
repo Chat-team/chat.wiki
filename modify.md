@@ -7,11 +7,11 @@
 
 ```
 {
-    userid: "234"
-    passwd: "abcde",
-    newpasswd: "ABCDE"
-    nickname: "newnickname",
-    email: "newxxx@xxx.com",
+    "userid" : "234"
+    "passwd" : "abcde",
+    "newpasswd" : "ABCDE"
+    "nickname" : "newnickname",
+    "email" : "newxxx@xxx.com",
 }
 ```
 
@@ -22,7 +22,7 @@
 
 ```
 {
-    status: "success"        // modify success.    
+    "status" : "success"        // modify success.    
             or "failed"      // empty userid or empty password
                              // or empty nickname or wrong password
             or "error",      // no such userid
