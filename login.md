@@ -7,8 +7,8 @@
 
 ```
 {
-    userid: "123",
-    passwd: "abcde",
+    "userid": "123",
+    "passwd" : "abcde",
 }
 ```
 
@@ -19,7 +19,7 @@
 
 ```
 {
-    status: "success"       // login success.    
+    "status" : "success"       // login success.    
             or "failed"     // wrong password.
             or "error",     // no such userid.
 }
