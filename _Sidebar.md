@@ -7,3 +7,4 @@
     + [QueryGroup](https://github.com/Chat-team/chat/wiki/querygroup)
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
+    + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
