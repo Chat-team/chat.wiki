@@ -7,9 +7,9 @@
 
 ```
 {
-    nickname: "nnn",
-    passwd: "abcde",
-    email: "xxx@xxx.com",
+    "nickname" : "nnn",
+    "passwd" : "abcde",
+    "email" : "xxx@xxx.com",
 }
 ```
 
@@ -20,9 +20,9 @@
 
 ```
 {
-    status: "success"        // register success.    
+    "status" : "success"        // register success.    
             or "failed",     // register failed, empty password or empty nickname.
-    username: 23,
+    "username" : 23,
 }
 ```
 
