@@ -1,14 +1,15 @@
 ### request
 
-+ api: `/register`
++ api: `/login`
 + method: `POST`
 + format: `JSON`
 + example
 
 ```
 {
-    userid: 123,
+    nickname: "nnn",
     passwd: "abcde",
+    email: "xxx@xxx.com",
 }
 ```
 
@@ -19,8 +20,9 @@
 
 ```
 {
-    status: "success" / "failed" / "error",
-    username: 30,
+    status: "success"        // register success.    
+            or "failed",     // register failed, empty password or empty nickname.
+    username: 23,
 }
 ```
 
