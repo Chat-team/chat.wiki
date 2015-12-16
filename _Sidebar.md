@@ -4,5 +4,6 @@
     + [Modify](https://github.com/Chat-team/chat/wiki/modify)
 * 群组信息管理
     + [ConstructGroup](https://github.com/Chat-team/chat/wiki/constructgroup)
+    + [QueryGroup](https://github.com/Chat-team/chat/wiki/querygroup)
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
