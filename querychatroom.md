@@ -2,14 +2,6 @@
 
 + api: `/querychatroom`
 + method: `POST`
-+ format: `JSON`
-+ example
-
-```
-{
-    "userid" : "1"
-}
-```
 
 ### response
 
