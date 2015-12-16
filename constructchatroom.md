@@ -7,8 +7,8 @@
 
 ```
 {
-    roomname: "chat",
-    description: "haha",
+    "roomname" : "chat",
+    "description" : "haha",
 }
 ```
 
@@ -19,7 +19,7 @@
 
 ```
 {
-    status: "success"       // construct success.    
+    "status" : "success"       // construct success.    
             or "failed",     // roomname is null.
 }
 ```
