@@ -8,3 +8,5 @@
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
+* 消息
+    + [消息格式定义](https://github.com/Chat-team/chat/wiki/message)
