@@ -5,8 +5,11 @@
 * 群组信息管理
     + [ConstructGroup](https://github.com/Chat-team/chat/wiki/constructgroup)
     + [QueryGroup](https://github.com/Chat-team/chat/wiki/querygroup)
+    + [JoinGroup](https://github.com/Chat-team/chat/wiki/joingroup)
+    + [FindGroup](https://github.com/Chat-team/chat/wiki/findgroup)
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
+    + [FindChatroom](https://github.com/Chat-team/chat/wiki/findChatroom)
 * 消息
     + [消息格式定义](https://github.com/Chat-team/chat/wiki/message)
