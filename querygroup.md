@@ -11,6 +11,6 @@
 ```
 {
     "status":"success",
-    "group":["1"]
+    "group":[{"groupid" : "1", "groupname" : "z"}]
 }
 ```
