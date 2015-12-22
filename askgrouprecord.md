@@ -20,5 +20,6 @@
 {
     "status" : "success"       // construct success.    
             or "failed",     // groupname or admin is null.
+    "grouprecord" : [{"userid" : "1", "ctime" : "xxxx-xx-xx", "content" : "lalala"}, {}]
 }
 ```
