@@ -12,6 +12,6 @@
 {
     "status" : "success",
                or "failed",
-    "group" : ["group":[{"userid" : "1", "nickname" : "z"}]]
+    "friend" : [{"userid" : "1", "nickname" : "z"}]]
 }
 ```
