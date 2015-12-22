@@ -11,6 +11,7 @@
 ```
 {
     "status" : "success",
+               or "failed",
     "chat" : []
 }
 ```
