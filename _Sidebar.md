@@ -2,11 +2,17 @@
     + [Register](https://github.com/Chat-team/chat/wiki/register)
     + [Login](https://github.com/Chat-team/chat/wiki/login)
     + [Modify](https://github.com/Chat-team/chat/wiki/modify)
+* 好友管理
+    + [MakeFriends](https://github.com/Chat-team/chat/wiki/makefriends)
+    + [QueryFriend](https://github.com/Chat-team/chat/wiki/queryfriend)
+    + [FindFriend](https://github.com/Chat-team/chat/wiki/findfriend)
+    + [AskChatRecord](https://github.com/Chat-team/chat/wiki/askchatrecord)
 * 群组信息管理
     + [ConstructGroup](https://github.com/Chat-team/chat/wiki/constructgroup)
     + [QueryGroup](https://github.com/Chat-team/chat/wiki/querygroup)
     + [JoinGroup](https://github.com/Chat-team/chat/wiki/joingroup)
     + [FindGroup](https://github.com/Chat-team/chat/wiki/findgroup)
+    + [AskGroupRecord](https://github.com/Chat-team/chat/wiki/askgrouprecord)
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
