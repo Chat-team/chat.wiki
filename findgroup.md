@@ -10,7 +10,7 @@
 
 ```
 {
-    "status":"success",
-    "group":["group":[{"groupid" : "1", "groupname" : "z"}]]
+    "status" : "success",
+    "group" : ["group":[{"groupid" : "1", "groupname" : "z"}]]
 }
 ```
