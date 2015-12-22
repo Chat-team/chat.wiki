@@ -10,6 +10,6 @@
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
-    + [FindChatroom](https://github.com/Chat-team/chat/wiki/findChatroom)
+    + [FindChatroom](https://github.com/Chat-team/chat/wiki/findchatroom)
 * 消息
     + [消息格式定义](https://github.com/Chat-team/chat/wiki/message)
