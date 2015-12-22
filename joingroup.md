@@ -1,0 +1,24 @@
+### request
+
++ api: `/joingroup`
++ method: `POST`
++ format: `JSON`
++ example
+
+```
+{
+    "targetid" : "1",
+}
+```
+
+### response
+
++ format: `JSON`
++ example
+
+```
+{
+    "status" : "success"       // construct success.    
+            or "failed",     // username or targerid is null.
+}
+```
