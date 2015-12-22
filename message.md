@@ -13,8 +13,6 @@ message格式定义
             or "exit",     // exit the chatroom.
             or "send",     // send message.
                            // 可选，聊天室聊天时，用于区分是进入，离开还是发送消息
-
-
 }
 ```
 
