@@ -11,6 +11,6 @@
 ```
 {
     "status":"success",
-    "chat":[1]
+    "chat":["1"]
 }
 ```
