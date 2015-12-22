@@ -19,6 +19,7 @@
 ```
 {
     "status" : "success",       // construct success.    
+               or "failed",
     "chatrecord" : [{"userid" : "1", "ctime" : "xxxx-xx-xx", "content" : "lalala"}, {}]
 }
 ```
