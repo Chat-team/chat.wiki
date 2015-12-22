@@ -9,8 +9,10 @@ message格式定义
     target: '',     // 好友聊天：target 为好友ID
                     // 群聊：target 为群组ID
                     // 聊天室聊天：target 为聊天室ID
-    status : "enter"       // enter the chatroom. 可选
+    status : "enter"       // enter the chatroom. 可选，聊天室聊天时， 用于区分是进入，离开还是发送消息
             or "exit",     // exit the chatroom.
+            or "send",     // send message.
+
 
 }
 ```
