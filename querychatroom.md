@@ -10,7 +10,7 @@
 
 ```
 {
-    "status":"success",
-    "chat":[]
+    "status" : "success",
+    "chat" : []
 }
 ```
