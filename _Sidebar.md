@@ -19,3 +19,5 @@
     + [FindChatroom](https://github.com/Chat-team/chat/wiki/findchatroom)
 * 消息
     + [消息格式定义](https://github.com/Chat-team/chat/wiki/message)
+* 删除操作
+    + [删除操作](https://github.com/Chat-team/chat/wiki/delete)
