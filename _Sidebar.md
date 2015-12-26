@@ -19,6 +19,8 @@
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
     + [FindChatroom](https://github.com/Chat-team/chat/wiki/findchatroom)
     + [MemberOfRoom](https://github.com/Chat-team/chat/wiki/memberofroom)
+* 留言管理
+    + [AddNote](https://github.com/Chat-team/chat/wiki/addnote)
 * 消息
     + [消息格式定义](https://github.com/Chat-team/chat/wiki/message)
 * 删除操作
