@@ -13,10 +13,12 @@
     + [JoinGroup](https://github.com/Chat-team/chat/wiki/joingroup)
     + [FindGroup](https://github.com/Chat-team/chat/wiki/findgroup)
     + [AskGroupRecord](https://github.com/Chat-team/chat/wiki/askgrouprecord)
+    + [MemberOfGroup](https://github.com/Chat-team/chat/wiki/memberofqroup)
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
     + [FindChatroom](https://github.com/Chat-team/chat/wiki/findchatroom)
+    + [MemberOfRoom](https://github.com/Chat-team/chat/wiki/memberofroom)
 * 消息
     + [消息格式定义](https://github.com/Chat-team/chat/wiki/message)
 * 删除操作
