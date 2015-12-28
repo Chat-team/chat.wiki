@@ -7,6 +7,7 @@
     + [QueryFriend](https://github.com/Chat-team/chat/wiki/queryfriend)
     + [FindFriend](https://github.com/Chat-team/chat/wiki/findfriend)
     + [AskChatRecord](https://github.com/Chat-team/chat/wiki/askchatrecord)
+    + [QueryUserInfo]((https://github.com/Chat-team/chat/wiki/queryuserinfo)
 * 群组信息管理
     + [ConstructGroup](https://github.com/Chat-team/chat/wiki/constructgroup)
     + [QueryGroup](https://github.com/Chat-team/chat/wiki/querygroup)
@@ -14,11 +15,13 @@
     + [FindGroup](https://github.com/Chat-team/chat/wiki/findgroup)
     + [AskGroupRecord](https://github.com/Chat-team/chat/wiki/askgrouprecord)
     + [MemberOfGroup](https://github.com/Chat-team/chat/wiki/memberofqroup)
+    + [QueryGroupInfo]((https://github.com/Chat-team/chat/wiki/querygroupinfo)
 * 聊天室管理
     + [ConstructChatroom](https://github.com/Chat-team/chat/wiki/constructchatroom)
     + [QueryChatroom](https://github.com/Chat-team/chat/wiki/querychatroom)
     + [FindChatroom](https://github.com/Chat-team/chat/wiki/findchatroom)
     + [MemberOfRoom](https://github.com/Chat-team/chat/wiki/memberofroom)
+    + [QueryRoomInfo]((https://github.com/Chat-team/chat/wiki/queryroominfo)
 * 留言管理
     + [AddNote](https://github.com/Chat-team/chat/wiki/addnote)
     + [ShowNote](https://github.com/Chat-team/chat/wiki/shownote)
