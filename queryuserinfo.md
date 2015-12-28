@@ -2,6 +2,14 @@
 
 + api: `/queryuserinfo`
 + method: `POST`
++ format: `JSON`
++ example
+
+```
+{
+    "targetid" : "1",
+}
+```
 
 ### response
 
