@@ -1,6 +1,6 @@
 ### request
 
-+ api: `/login`
++ api: `/register`
 + method: `POST`
 + format: `JSON`
 + example
