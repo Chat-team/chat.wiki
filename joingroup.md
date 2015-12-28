@@ -1,6 +1,6 @@
 ### request
 
-+ api: `/makefriends`
++ api: `/joingroup`
 + method: `POST`
 + format: `JSON`
 + example
